@@ -1,0 +1,3 @@
+Éste es un proyecto para la escuela secundaria Juan XXIII, en donde quisimos hacer un resuelve-laberintos con solo dos sensores ultrasónicos y dos ruedas (conectadas a un motor DC) que aporten tracción más dos ruedas que aporten estabilidad y facilidad de giro (aunque más tarde decidí sacar una porque le quitaba tracción a las ruedas y era innecesaria).
+
+El código de éste proyecto está hecho por nosotros mismos, como una manera de profundizar y poner en la práctica los conocimientos que nos dieron en Técnicas Digitales. Esperamos que para el próximo trimestre tengamos el suficiente conocimiento para poder cumplir los objetivos que propusimos en el anteproyecto.
